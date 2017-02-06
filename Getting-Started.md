@@ -1,6 +1,7 @@
 # Getting Started
 ## Visual Studio
 The quickest way to get started with Xalami is by downloading and installing the Visual Studio extension from the Visual Studio Marketplace [add link here once it's uploaded].
+
 Once it's downloaded and installed, you should be able to find Xalami under `File -> New Project -> Visual C# -> Cross-Platform` in Visual Studio.
 
 ## Xamarin Studio
