@@ -12,7 +12,7 @@ Once the Locator has been initialized, registering your services is easy. Take a
 
 `SimpleIoc.Default.Register<ISettingsService>(() => new SettingsService());`
 
-What if your SettingsService's constructor depends on, say, your NavigationService? Well, you'd just initialize your NavigationService first and hold onto a reference!
+What if your SettingsService's constructor depends on, say, your NavigationService? Well, you'd just initialize your NavigationService first and hold onto a reference, like so:
 
 ```C#
 var navigationService = new NavigationService();
@@ -52,4 +52,4 @@ And then, in order for the IoC container to construct the ViewModel, you just ha
 
 `ServiceLocator.Current.GetInstance<MainViewModel>();`
 
-And that will return your ViewModel with all its dependencies fulfilled!
+And that will return your ViewModel with all its dependencies fulfilled.
