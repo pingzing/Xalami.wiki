@@ -1,1 +1,1 @@
-Welcome to the Xalami documentation wiki!
+Hi! Thanks for your interest in Xalami! You can take a look at our [Getting Started](https://github.com/futurice/Xalami/wiki/Getting-Started) page, or just hang out here. No rush.
