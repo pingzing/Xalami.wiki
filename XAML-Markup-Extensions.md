@@ -53,6 +53,6 @@ First, you need to import the extension's namespace at the top of your XAML file
     <Label Text="{ext:LocalizeExtension YourStringKey}"/> 
 ```
 
-If an element with the given key exists in your localized string resources, it will be returned. Otherwise, behavior differs slightly depending on whether or not the DEBUG symbol is defined.
+If an element with the given key exists in your localized string resources, it will be returned. If it does not exist, behavior differs slightly depending on whether or not the DEBUG symbol is defined.
 * If DEBUG is defined, an ArgumentException will be thrown.
 * If DEBUG is _not_ defined, the name of the key with a `#` prepended will be returned. So if your key is "YourStringKey", the returned value will be `#YourStringKey`.
