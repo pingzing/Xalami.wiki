@@ -32,4 +32,21 @@ This would find any of the following, based on the device's current resolution:
 Note that Android imposes a number of restrictions on naming assets, so naming all your assets in `lowercase_only_snake_case` is recommended.
 
 ## The LocalizeExtension
-[TBD]
+This allows you to easily refer to a string by its key from your localized string resources in XAML markup.
+
+### Using the extension
+First, you need to import the extension's namespace at the top of your XAML file. Then, anywhere you use it, you just prefix it with the namespace alias, like so:
+
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Xalami.Views"
+             x:Class="Xalami.Views.MainPage"
+             xmlns:ext="clr-namespace:Xalami.XamlExtensions">
+
+    <Label Text="{ext:LocalizeExtension YourStringKey}"/> 
+```
+
+If an element with the given key exists in your localized string resources, it will be returned. Otherwise, behavior differs slightly depending on whether or not the DEBUG symbol is defined.
+* If DEBUG is defined, an ArgumentException will be thrown.
+* If DEBUG is _not_ defined, the name of the key with a `#` prepended will be returned. So if your key is "YourStringKey", the returned value will be `#YourStringKey`.
