@@ -10,7 +10,7 @@ You can also download it directly from inside the IDE. Go to Tools -> Extension 
 Once it's downloaded and installed, you should be able to find Xalami under `File -> New Project -> Visual C# -> Cross-Platform` in Visual Studio.
 
 ### Xamarin Studio
-A Xamarin Studio Addin (that should also work with Visual Studio for Mac) is in the works! You can track its progress in [the feature branch](https://github.com/futurice/Xalami/tree/feat/xamarin-studio-addin). It's very close to being ready, and it should be ready and available in the gallery soon!
+A Xamarin Studio Addin is available on the [repository's Releases page](https://github.com/futurice/Xalami/releases) (you'll want the `.mdpack` file), and we're working on getting it into the Xamarin Studio Addin gallery!
 
 ## Using Xalami
 Check out the links on the sidebar to the right. Some good places to start:
