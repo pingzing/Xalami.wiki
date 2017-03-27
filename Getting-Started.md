@@ -14,5 +14,5 @@ A Xamarin Studio Addin is available on the [repository's Releases page](https://
 
 ## Using Xalami
 Check out the links on the sidebar to the right. Some good places to start:
-* [ViewModel Locator](https://github.com/futurice/Xalami/wiki/MVVM-Tips-and-Helpers)
+* [ViewModel Locator](https://github.com/futurice/Xalami/wiki/ViewModel-Locator)
 * [Navigation Service](https://github.com/futurice/Xalami/wiki/Navigation-Service)
